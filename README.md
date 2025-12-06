@@ -1,2 +1,2 @@
 # web-demo
-This is a demo for frontend design
+This is a demo for frontend design.
